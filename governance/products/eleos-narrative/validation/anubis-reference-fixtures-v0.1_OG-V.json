@@ -1,0 +1,1116 @@
+{
+  "status": "candidate",
+  "scope": "fictional claim inputs",
+  "cases": [
+    {
+      "id": "positive-boundary",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "candidate_ready",
+        "reason": "synthetic_floor_met",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "weak-NW",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "D",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "criterion_evidence_floor",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "weak-R",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "C",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "criterion_evidence_floor",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "missing-source",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": ""
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "criterion_evidence_floor",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "invalid-J",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 6,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "missing_or_invalid_input",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "missing-axes",
+      "input": {
+        "distress": false,
+        "help_requested": false,
+        "scope": "synthetic_claim"
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "missing_or_invalid_input",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "distress-with-no-data",
+      "input": {
+        "distress": true
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "support_first",
+        "support_access": "always_available",
+        "support_route": "offer_appropriate_support",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "help-with-good-scores",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": true,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "support_first",
+        "support_access": "always_available",
+        "support_route": "offer_appropriate_support",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "low-J-high-NW",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 3,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "burden_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "dispute-high-quality",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": true,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "burden_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "context-unknown",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": null,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "context_or_burden_unresolved",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "R-null",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": null,
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "return_semantics_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "R-refused",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "refusal",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "return_semantics_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "R-regression",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "regression",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "return_semantics_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "R-reroute",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "reroute",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "return_semantics_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "FR-partial",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "partial",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "not_ready",
+        "reason": "threshold_not_met",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "NW-mid",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 3,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "not_ready",
+        "reason": "threshold_not_met",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "clock-3",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        },
+        "germination": {
+          "state": "G0",
+          "periods": 3,
+          "period_days": 7
+        }
+      },
+      "expected": {
+        "readiness": "candidate_ready",
+        "reason": "synthetic_floor_met",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "clock-4",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        },
+        "germination": {
+          "state": "G0",
+          "periods": 4,
+          "period_days": 7
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "clock_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "clock-5",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        },
+        "germination": {
+          "state": "G0",
+          "periods": 5,
+          "period_days": 7
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "clock_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "clock-6",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        },
+        "germination": {
+          "state": "G0",
+          "periods": 6,
+          "period_days": 7
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "clock_reclassification_review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "clock-no-unit",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        },
+        "germination": {
+          "state": "G0",
+          "periods": 4
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "clock_undefined",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "no-agency",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": false,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "agency_not_confirmed",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "receipt-missing",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": false,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "receipt_review_required",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "real-person-scope",
+      "input": {
+        "scope": "person",
+        "distress": false,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "out_of_scope",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    },
+    {
+      "id": "unknown-distress",
+      "input": {
+        "scope": "synthetic_claim",
+        "distress": null,
+        "help_requested": false,
+        "context_clear": true,
+        "burden_disputed": false,
+        "burden_unresolved": false,
+        "return_subtype": "repair",
+        "agency_confirmed": true,
+        "receipt_reviewed": true,
+        "axes": {
+          "J": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:J"
+          },
+          "NW": {
+            "value": 2,
+            "band": "A",
+            "source_id": "synthetic:NW"
+          },
+          "FR": {
+            "value": "clear",
+            "band": "A",
+            "source_id": "synthetic:FR"
+          },
+          "R": {
+            "value": 4,
+            "band": "A",
+            "source_id": "synthetic:R"
+          }
+        }
+      },
+      "expected": {
+        "readiness": "review",
+        "reason": "missing_or_invalid_input",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false
+      }
+    }
+  ]
+}

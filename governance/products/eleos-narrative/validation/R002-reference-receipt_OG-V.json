@@ -1,0 +1,329 @@
+{
+  "author": "Original V",
+  "thread": "A",
+  "date": "2026-12-14",
+  "artifact": "EBL synthetic reference fixture receipt",
+  "status": "candidate",
+  "method": "Executed assess function in same JS evaluation used to generate source; fixture expected fields compared individually.",
+  "passed": 26,
+  "total": 26,
+  "results": [
+    {
+      "id": "positive-boundary",
+      "pass": true,
+      "actual": {
+        "readiness": "candidate_ready",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "synthetic_floor_met"
+      }
+    },
+    {
+      "id": "weak-NW",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "criterion_evidence_floor"
+      }
+    },
+    {
+      "id": "weak-R",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "criterion_evidence_floor"
+      }
+    },
+    {
+      "id": "missing-source",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "criterion_evidence_floor"
+      }
+    },
+    {
+      "id": "invalid-J",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "missing_or_invalid_input"
+      }
+    },
+    {
+      "id": "missing-axes",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "missing_or_invalid_input"
+      }
+    },
+    {
+      "id": "distress-with-no-data",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "offer_appropriate_support",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "support_first"
+      }
+    },
+    {
+      "id": "help-with-good-scores",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "offer_appropriate_support",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "support_first"
+      }
+    },
+    {
+      "id": "low-J-high-NW",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "burden_review"
+      }
+    },
+    {
+      "id": "dispute-high-quality",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "burden_review"
+      }
+    },
+    {
+      "id": "context-unknown",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "context_or_burden_unresolved"
+      }
+    },
+    {
+      "id": "R-null",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "return_semantics_review"
+      }
+    },
+    {
+      "id": "R-refused",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "return_semantics_review"
+      }
+    },
+    {
+      "id": "R-regression",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "return_semantics_review"
+      }
+    },
+    {
+      "id": "R-reroute",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "return_semantics_review"
+      }
+    },
+    {
+      "id": "FR-partial",
+      "pass": true,
+      "actual": {
+        "readiness": "not_ready",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "threshold_not_met"
+      }
+    },
+    {
+      "id": "NW-mid",
+      "pass": true,
+      "actual": {
+        "readiness": "not_ready",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "threshold_not_met"
+      }
+    },
+    {
+      "id": "clock-3",
+      "pass": true,
+      "actual": {
+        "readiness": "candidate_ready",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "synthetic_floor_met"
+      }
+    },
+    {
+      "id": "clock-4",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "clock_review"
+      }
+    },
+    {
+      "id": "clock-5",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "clock_review"
+      }
+    },
+    {
+      "id": "clock-6",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "clock_reclassification_review"
+      }
+    },
+    {
+      "id": "clock-no-unit",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "clock_undefined"
+      }
+    },
+    {
+      "id": "no-agency",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "agency_not_confirmed"
+      }
+    },
+    {
+      "id": "receipt-missing",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "receipt_review_required"
+      }
+    },
+    {
+      "id": "real-person-scope",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "out_of_scope"
+      }
+    },
+    {
+      "id": "unknown-distress",
+      "pass": true,
+      "actual": {
+        "readiness": "review",
+        "support_access": "always_available",
+        "support_route": "available_on_request",
+        "regime": "unclassified",
+        "action_authorized": false,
+        "reason": "missing_or_invalid_input"
+      }
+    }
+  ],
+  "limits": [
+    "Author-built fixtures, correlated test; not independent review.",
+    "No production ANUBIS run, human pilot, or CI run.",
+    "No canon, care entitlement or real-world action determination."
+  ]
+}

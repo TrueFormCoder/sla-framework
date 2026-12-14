@@ -1,0 +1,109 @@
+{
+  "artifact": "EBL-Semantic-Crosswalk v0.1",
+  "author": "Original V",
+  "thread": "A",
+  "status": "candidate",
+  "source_versions": [
+    "June 2 archive v1.2",
+    "ELEOS_NL_REGIME_REGISTRY_v0.2"
+  ],
+  "entries": [
+    {
+      "legacy_id": "CAT",
+      "earlier": {
+        "id": "NL-EARLY-CAT",
+        "name": "Cataclysmic Renewal",
+        "type": "arc"
+      },
+      "sync": {
+        "id": "NL-SYNC-CAT",
+        "name": "Catalytic Disruption",
+        "type": "event"
+      },
+      "relation": "distinct",
+      "status": "candidate",
+      "automatic_merge": false
+    },
+    {
+      "legacy_id": "DHA",
+      "earlier": {
+        "id": "NL-EARLY-DHA",
+        "name": "Dharma Complexity",
+        "type": "duty_conflict"
+      },
+      "sync": {
+        "id": "NL-SYNC-DHA",
+        "name": "Dharmic Alignment",
+        "type": "role_condition"
+      },
+      "relation": "distinct",
+      "status": "candidate",
+      "automatic_merge": false
+    },
+    {
+      "legacy_id": "COV",
+      "earlier": {
+        "id": "NL-EARLY-COV",
+        "name": "Covenant Recursion",
+        "type": "process"
+      },
+      "sync": {
+        "id": "NL-SYNC-COV",
+        "name": "Covenant Coherence",
+        "type": "agreement_condition"
+      },
+      "relation": "distinct",
+      "status": "candidate",
+      "automatic_merge": false
+    },
+    {
+      "legacy_id": "TRK",
+      "earlier": {
+        "id": "NL-EARLY-TRK",
+        "name": "Trickster Matrix",
+        "type": "motif"
+      },
+      "sync": {
+        "id": "NL-SYNC-TRK",
+        "name": "Active Witness / Tracking",
+        "type": "observation_mode"
+      },
+      "relation": "distinct",
+      "status": "candidate",
+      "automatic_merge": false
+    },
+    {
+      "legacy_id": "PSY",
+      "earlier": {
+        "id": "NL-EARLY-PSY",
+        "name": "Psychological Integration",
+        "type": "process"
+      },
+      "sync": {
+        "id": "NL-SYNC-PSY",
+        "name": "Psychic Saturation",
+        "type": "capacity_condition"
+      },
+      "relation": "distinct",
+      "status": "candidate",
+      "automatic_merge": false
+    },
+    {
+      "legacy_id": "REV",
+      "earlier": {
+        "id": "NL-EARLY-REV",
+        "name": "Revelatory Unveiling",
+        "type": "interpretive_event"
+      },
+      "sync": {
+        "id": "NL-SYNC-REV",
+        "name": "Revelatory Recognition",
+        "type": "interpretive_event"
+      },
+      "relation": "possible_alias_unverified",
+      "status": "candidate",
+      "automatic_merge": false
+    }
+  ],
+  "notes": "IDs are local proposal aliases only; no mutation of upstream IDs."
+}
